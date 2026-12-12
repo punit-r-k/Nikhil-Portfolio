@@ -1730,6 +1730,40 @@ body[data-score-src] main > .section:not(.section--navy) .program-notes {
   font-size: 0.76rem;
 }
 
+.form-verification {
+  margin-bottom: 23px;
+  min-width: 0;
+}
+
+.verification-status,
+.contact-form .form-status {
+  color: var(--navy);
+}
+
+.verification-status {
+  margin: 8px 0;
+  font-size: 0.76rem;
+}
+
+.verification-retry {
+  padding: 6px 0;
+  color: var(--navy);
+  background: transparent;
+  border: 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.contact-form button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.form-note a {
+  color: inherit;
+  text-decoration: underline;
+}
+
   .form-fields-shell {
     display: grid;
     grid-template-rows: 1fr;
