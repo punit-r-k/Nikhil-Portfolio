@@ -1306,6 +1306,14 @@ body[data-score-src] main > .section:not(.section--navy) .program-notes {
   line-height: 1.45;
 }
 
+.program-notes em {
+  font-style: italic;
+}
+
+.program-notes + .program-notes {
+  margin-top: 1em;
+}
+
 .program-notes--long {
   max-width: 820px;
   font-family: var(--sans);
